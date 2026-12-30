@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        /* Block elements */
+        .block-example {
+            display: block;
+            background-color: lightblue;
+            padding: 10px;
+            margin: 5px;
+        }
+
+        /* Inline elements */
+        .inline-example {
+            display: inline;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        /* Inline-block elements */
+        .inline-block-example {
+            display: inline-block;
+            background-color: lightpink;
+            padding: 15px;
+            margin: 5px;
+        }
+
+        /* Navigation using float */
+        nav {
+            background-color: #222;
+            overflow: auto;
+        }
+
+        nav a {
+            float: left;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        nav a:hover {
+            background-color: red;
+        }
+
+        /* Clear property */
+        .content {
+            clear: both;
+            padding: 20px;
+            background-color: #eeeeee;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Navigation Menu</h1>
+
+    <h2>Block Elements</h2>
+    <div class="block-example">Block Element 1</div>
+    <div class="block-example">Block Element 2</div>
+
+    <h2>Inline Elements</h2>
+    <span class="inline-example">Inline Element 1</span>
+    <span class="inline-example">Inline Element 2</span>
+
+    <h2>Inline-Block Elements</h2>
+    <div class="inline-block-example">Inline Block 1</div>
+    <div class="inline-block-example">Inline Block 2</div>
+
+    <h2>Navigation Menu using Float</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="content">
+        <h2 id="home">Welcome to Our Website</h2>
+        <p>This is an example of a navigation menu created using CSS float.</p>
+        <p>The clear property prevents this content from wrapping around floated elements.</p>
+    </div>
+
+</body>
+</html>
